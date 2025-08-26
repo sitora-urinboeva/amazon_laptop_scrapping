@@ -1,0 +1,1 @@
+This project is a web scraping script built with Selenium that collects detailed information about laptops from Amazon.in. The script navigates through search result pages, opens each product page, extracts relevant laptop specifications, and saves the data into a CSV file for further analysis.
